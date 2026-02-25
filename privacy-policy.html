@@ -77,14 +77,28 @@
             Quiz- und Lernnotizen, App-Einstellungen sowie zugehoerige Metadaten.
         </p>
 
-        <h3>3.2 KI-Funktionen (Google Gemini)</h3>
+        <h3>3.2 KI-Funktionen (Google Gemini, OpenAI und Cloudflare Proxy)</h3>
         <p>
             Fuer Transkription, Zusammenfassung, Uebersetzung, Frage-Antwort,
-            Quiz- und Lernfunktionen werden Inhalte an Google Gemini uebermittelt,
-            soweit die jeweilige Funktion von Ihnen genutzt wird.
+            Quiz- und Lernfunktionen werden Inhalte je nach genutzter Funktion und Konfiguration
+            an Google Gemini und/oder OpenAI uebermittelt.
         </p>
         <p>
-            Weitere Informationen: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+            Die Uebermittlung kann direkt an den jeweiligen KI-Anbieter oder ueber einen von uns
+            betriebenen Cloudflare Worker Proxy erfolgen. Bei Nutzung des Proxys koennen Inhalte
+            technisch ueber Cloudflare verarbeitet und an den jeweiligen KI-Anbieter weitergeleitet werden.
+        </p>
+        <p>
+            Fuer Quotensteuerung, Missbrauchspraevention und stabilen Betrieb koennen dabei
+            technische Metadaten verarbeitet werden (z. B. Funktionskennung, Session-ID,
+            anonyme oder konto-bezogene Kennung, Nutzungszaehler und Zeitstempel). Diese
+            Informationen koennen in einer Cloudflare-D1-Datenbank gespeichert werden.
+        </p>
+        <p>
+            Weitere Informationen:
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google</a>,
+            <a href="https://platform.openai.com/docs/guides/your-data" target="_blank" rel="noopener noreferrer">OpenAI</a>,
+            <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare</a>
         </p>
 
         <h3>3.3 Authentifizierung und Konto</h3>
@@ -136,12 +150,21 @@
             gesetzlicher Pflichten aufbewahrt, soweit erforderlich. Fuer Verarbeitungen bei Drittanbietern
             gelten deren jeweilige Speicherfristen.
         </p>
+        <p>
+            Soweit KI-Funktionen ueber unseren Cloudflare-Proxy genutzt werden, koennen
+            Nutzungszaehler und zugehoerige Metadaten (z. B. Funktionskennung, Session-ID,
+            Kennung und Zeitstempel) fuer Quotensteuerung und Missbrauchspraevention in
+            Cloudflare D1 gespeichert werden. Die Speicherdauer richtet sich nach den
+            betrieblichen Erfordernissen und der jeweils eingesetzten technischen Konfiguration.
+        </p>
 
         <h2>6. Empfaenger und Weitergabe an Dritte</h2>
         <p>
             Daten koennen an folgende Dienstleister uebermittelt werden, soweit dies fuer die jeweilige Funktion erforderlich ist:
         </p>
         <ul>
+            <li>Cloudflare (Workers/D1 fuer KI-Proxy, Sicherheits- und Quotenfunktionen)</li>
+            <li>OpenAI (KI-Verarbeitung, z. B. Antworten/Analyse)</li>
             <li>Google Gemini (KI-Verarbeitung)</li>
             <li>Google AdMob (Anzeigenbereitstellung und -messung)</li>
             <li>Supabase (Authentifizierung und Sitzungsverwaltung)</li>
@@ -153,8 +176,9 @@
         <h2>7. Internationale Datentransfers</h2>
         <p>
             Bei Nutzung von Drittanbietern kann eine Verarbeitung in Staaten ausserhalb der EU/des EWR stattfinden.
-            In diesen Faellen erfolgt die Verarbeitung auf Grundlage geeigneter Garantien nach den anwendbaren Datenschutzvorschriften,
-            soweit erforderlich.
+            Dies kann insbesondere OpenAI und Cloudflare sowie weitere weltweit taetige Anbieter betreffen.
+            Eine Verarbeitung kann dabei insbesondere in den USA erfolgen. In diesen Faellen erfolgt die Verarbeitung
+            auf Grundlage geeigneter Garantien nach den anwendbaren Datenschutzvorschriften, soweit erforderlich.
         </p>
 
         <h2>8. Cookies und Tracking</h2>
